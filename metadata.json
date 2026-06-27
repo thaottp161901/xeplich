@@ -1,0 +1,6 @@
+{
+  "name": "Automated Staff Scheduler",
+  "description": "Website xếp lịch làm việc nhân viên tự động dựa trên dữ liệu từ Google Sheets và hiển thị kết quả trực quan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
